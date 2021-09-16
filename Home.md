@@ -1,7 +1,12 @@
-## The CanUseTimer wiki
+# The CanUseTimer wiki
 ---
 
 ### Topics:
-[How to install]()
-[How to use]()
+- [How to install]()
+   - [Linux]()
+   - [Windows]()
+- [How to use]()
+
+## How install?
+### Linux
 
