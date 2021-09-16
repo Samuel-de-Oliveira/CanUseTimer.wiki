@@ -7,6 +7,7 @@
    - [Windows]()
 - [How to use]()
 
+---
 ## How install
 ### Linux
 ### Windows
