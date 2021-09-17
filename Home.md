@@ -10,7 +10,7 @@
 ---
 ## How install
 ### Linux
-First you need to download the tar.xz file [here](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/releases/download/0.1.4/CanUseTimer-v0.1.4-Linux.tar.xz)
+First you need to clone the project directory or download the tar.xz file [here](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/releases/)
 and extract using terminal or interface (Don't matter), later
 run the `install.sh` file. to run the file you have 2 ways:
 
