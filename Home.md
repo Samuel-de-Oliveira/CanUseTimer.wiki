@@ -1,4 +1,4 @@
-# The CanUseTimer wiki
+# The CanUseTimer wiki ![Logo](https://github.com/Samuel-de-Oliveira/CanUseTimer/blob/main/Images/CanUseTimerLogo.png)
 ---
 
 <strong>Topics:</strong>
@@ -6,6 +6,9 @@
    - [Linux](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/wiki#linux)
    - [Windows (Coming soon)]()
 - [How to use (Coming soon)]()
+- [Timer settings](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/wiki#timer-settings)
+   - [modality](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/wiki#modality)
+   - [ask+2](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/wiki#ask2)
 
 ---
 ## How install
@@ -17,10 +20,48 @@ run the `install.sh` file. to run the file you have 2 ways:
 - Some distros you can use double click in "install.sh" file and run
 - Opening the terminal in the folder and digit: `sudo ./install.sh`
 
-The file will move all files to /opt/ and create a execute in /bin/ basically.
+The file will move all files to /opt/ and create a execute in
+/bin/ basically.
 
 ### Windows
 - coming soon
+
+---
 ## How to use
 - coming soon
 
+---
+## Timer settings
+The program have a config file who you can configure somethings into.
+The file is setting.json, it's located in:
+
+- Linux: /opt/CanUseTimer/lib/setting.json
+- Windows: [The program locate]\lib\setting.json
+
+The structure of file when opened with a text editor is:
+```json
+{
+    "modality": "3x3",
+    "ask+2": true
+}
+```
+all these parameters can be edited only with a text editor, all the
+explains about parameters is down...
+
+### "modality"
+this parameter change the modality who you want to practice, the last
+released version have only 3 modalities can be write:
+
+- "3x3": 3x3x3 Rubik's cube;
+- "2x2": 2x2x2 Rubik's cube;
+- "pyra": Pyraminx puzzle.
+
+when changed, the modality will change too the scrambler's format to
+modality selected.
+
+### "ask+2"
+This parameter only change the "+2 asker" window when the timer is
+finished, like the photo:
+
+In the photo the "ask+2" is active(true) to inactive this function
+you need to change the `true` to `false` like this: `"ask+2": false`.
