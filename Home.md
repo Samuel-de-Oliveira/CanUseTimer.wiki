@@ -60,8 +60,10 @@ when changed, the modality will change too the scrambler's format to
 modality selected.
 
 ### "ask+2"
-This parameter only change the "+2 asker" window when the timer is
-finished, like the photo:
+This parameter only active or inactive the "+2 asker" window when the
+timer is finished, like the photo:
+
+![CanUseTimer running in i3 with ask+2 active](https://github.com/Samuel-de-Oliveira/CanUseTimer/blob/main/Images/wiki/Captura%20de%20tela_2021-09-18_17-32-41.png)
 
 In the photo the "ask+2" is active(true) to inactive this function
 you need to change the `true` to `false` like this: `"ask+2": false`.
