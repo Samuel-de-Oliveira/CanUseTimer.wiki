@@ -21,7 +21,13 @@ run the `install.sh` file. to run the file you have 2 ways:
 - Opening the terminal in the folder and digit: `sudo ./install.sh`
 
 The file will move all files to /opt/ and create a execute in
-/bin/ basically.
+/bin/ basically. After this the program only will run in terminal
+emulator with command:
+
+    sudo canusetimer
+
+Need sudo because the program have a lib who need be super-user to
+run for any reason, and yeah I hate this a lot!
 
 ### Windows
 - coming soon
@@ -57,7 +63,8 @@ released version have only 3 modalities can be write:
 - "pyra": Pyraminx puzzle.
 
 when changed, the modality will change too the scrambler's format to
-modality selected.
+modality selected. This can be changed too in program without write
+nothing.
 
 ### "ask+2"
 This parameter only active or inactive the "+2 asker" window when the
