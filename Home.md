@@ -12,7 +12,7 @@
 
 ---
 ## How install
-### Linux
+### Linux :penguin:
 First you need to clone the project directory or download the tar.xz file [here](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/releases/)
 and extract using terminal or interface (Don't matter), later
 run the `install.sh` file. to run the file you have 2 ways:
@@ -51,8 +51,9 @@ The structure of file when opened with a text editor is:
     "ask+2": true
 }
 ```
-all these parameters can be edited only with a text editor, all the
-explains about parameters is down...
+all these parameters can be edited only with a text editor, but some
+parameters can be change in program too in setting window, without you
+open the config file and you can broken something:wink:.
 
 ### "modality"
 this parameter change the modality who you want to practice, the last
@@ -60,6 +61,7 @@ released version have only 3 modalities can be write:
 
 - "3x3": 3x3x3 Rubik's cube;
 - "2x2": 2x2x2 Rubik's cube;
+- "4x4": 4x4x4 Rubik's cube;
 - "pyra": Pyraminx puzzle.
 
 when changed, the modality will change too the scrambler's format to
@@ -74,3 +76,4 @@ timer is finished, like the photo:
 
 In the photo the "ask+2" is active (true) to inactive this function
 you need to change the `true` to `false` like this: `"ask+2": false`.
+This can be changed too in program without write nothing.
