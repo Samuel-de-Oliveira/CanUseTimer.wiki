@@ -4,7 +4,7 @@
 <strong>Topics:</strong>
 - [How to install](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/wiki#how-install)
    - [Linux](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/wiki#linux)
-   - [Windows (Coming soon)]()
+   - [Windows](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/wiki#windows)
 - [How to use (Coming soon)]()
 - [Timer settings](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/wiki#timer-settings)
    - [modality](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/wiki#modality)
@@ -30,7 +30,16 @@ Need sudo because the program have a lib who need be super-user to
 run for any reason, and yeah I hate this a lot!
 
 ### Windows
-- coming soon
+The program sadly don't have a official installer for windows, but
+you can run only a execute of program in a .zip file To download
+the .zip file needed you can click [here](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/releases/)
+
+After downloaded you need to extract the file in a folder to program
+and finally you have the execute file of program, it will run normally
+if you do double click in file.
+
+warning: Don't delete the setting.json file or the program don't will
+work!
 
 ---
 ## How to use
@@ -42,7 +51,7 @@ The program have a config file who you can configure somethings into.
 The file is setting.json, it's located in:
 
 - Linux: /opt/CanUseTimer/lib/setting.json
-- Windows: [The program locate]\lib\setting.json
+- Windows: Only the `setting.json` file in same directory of program.
 
 The structure of file when opened with a text editor is:
 ```json
