@@ -12,7 +12,7 @@
    - [ask+2](#ask2)
 
 ---
-## How install
+## How to install
 ### Linux :penguin:
 First you need to clone the project directory or download the tar.xz file [here](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/releases/)
 and extract using terminal or interface (Don't matter), later
