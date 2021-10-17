@@ -2,13 +2,14 @@
 ---
 
 <strong>Topics:</strong>
-- [How to install](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/wiki#how-install)
-   - [Linux](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/wiki#linux)
-   - [Windows](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/wiki#windows)
-- [How to use (Coming soon)]()
-- [Timer settings](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/wiki#timer-settings)
-   - [modality](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/wiki#modality)
-   - [ask+2](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/wiki#ask2)
+- [How to install](#how-install)
+   - [Linux](#linux)
+   - [Windows](#windows)
+- [How to use](#how-to-use)
+   - [parameters](#parameters)
+- [Timer settings](#timer-settings)
+   - [modality](#modality)
+   - [ask+2](#ask2)
 
 ---
 ## How install
@@ -43,7 +44,22 @@ work!
 
 ---
 ## How to use
-- coming soon
+### Parameters
+The program have only 2 parameters:
+
+- --start or -s
+- --help or -h
+
+**--start or -s (canusetimer -s [modality])**
+
+you will start a average of 5 and exit the program after.
+If you don't digit the modality the program will chose the
+modality from `setting.json` (Go to settings wiki for more
+datails).
+
+**--help or -h (canusetimer --help)** 
+
+Show a help message to you.
 
 ---
 ## Timer settings
@@ -71,7 +87,11 @@ released version have only 3 modalities can be write:
 - "3x3": 3x3x3 Rubik's cube;
 - "2x2": 2x2x2 Rubik's cube;
 - "4x4": 4x4x4 Rubik's cube;
-- "pyra": Pyraminx puzzle.
+- "5x5": 5x5x5 Rubik's cube;
+- "6x6": 6x6x6 Rubik's Cube;
+- "7x7": 7x7x7 Rubik's Cube;
+- "pyra": Pyraminx puzzle;
+- "skewb": Skewb puzzle.
 
 when changed, the modality will change too the scrambler's format to
 modality selected. This can be changed too in program without write
