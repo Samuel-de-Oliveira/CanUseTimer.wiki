@@ -5,6 +5,7 @@
 - [How to install](#how-install)
    - [Linux](#linux)
    - [Windows](#windows)
+   - [Run directly source code](#Python)
 - [How to use](#how-to-use)
    - [parameters](#parameters)
 - [Timer settings](#timer-settings)
@@ -14,9 +15,8 @@
 ---
 ## How to install
 ### Linux :penguin:
-First you need to clone the project directory or download the tar.xz file [here](https://github.com/Samuel-de-Oliveira/CanUseTimer-Terminal/releases/)
-and extract using terminal or interface (Don't matter), later
-run the `install.sh` file. to run the file you have 2 ways:
+First you need to clone the project directory or download the tar.xz file [here](https://github.com/Samuel-de-Oliveira/CanUseTimer/releases/)
+and extract the file, after this run the `install.sh` file. to run the file you have 2 ways:
 
 - Some distros you can use double click in "install.sh" file and run
 - Opening the terminal in the folder and digit: `sudo ./install.sh`
@@ -39,8 +39,17 @@ After downloaded you need to extract the file in a folder to program
 and finally you have the execute file of program, it will run normally
 if you do double click in file.
 
-warning: Don't delete the setting.json file or the program don't will
+> :warning: Don't delete the setting.json file or the program don't will
 work!
+
+### Python
+
+if you want to run from the source code you need to install python in
+your machine and the keyboard library, the library can be installed
+typing `pip install keyboard` in your terminal console.
+
+to run you need to open the `Main.py` file with a double
+click or typing `python Main.py` in your terminal console
 
 ---
 ## How to use
