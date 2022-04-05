@@ -43,13 +43,20 @@ if you do double click in file.
 work!
 
 ### Python
+To run directly from source code you will need some tools to do this, them
+are:
 
-if you want to run from the source code you need to install python in
-your machine and the keyboard library, the library can be installed
-typing `pip install keyboard` in your terminal console.
+- Python (Version equal or higher than 3.7);
+- Pip (Probably comes with the python install).
 
-to run you need to open the `Main.py` file with a double
-click or typing `python Main.py` in your terminal console
+after have all tools you need first install all required library to program
+start, to install type in your terminal or console:
+
+    pip install -r requirements.txt
+
+then now you can finally run with the follow command:
+
+   python Main.py
 
 ---
 ## How to use
