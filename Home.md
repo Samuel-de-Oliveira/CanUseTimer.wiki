@@ -56,7 +56,7 @@ start, to install type in your terminal or console:
 
 then now you can finally run with the follow command:
 
-   python Main.py
+    python Main.py
 
 ---
 ## How to use
